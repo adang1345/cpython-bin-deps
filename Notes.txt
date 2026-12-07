@@ -1,8 +1,7 @@
-start with https://github.com/python/cpython-source-deps/releases/tag/tk-9.0.4.1
-fix Vista incompatibility and push tag tk-9.0.4.2 to https://github.com/adang1345/cpython-source-deps
+start with https://github.com/python/cpython-source-deps/releases/tag/tk-9.0.5.0
+fix Vista incompatibility and push tag tk-9.0.5.1 to https://github.com/adang1345/cpython-source-deps
 
-start with Python 3.15.0rc1 source
-edit PCbuild/get_externals.bat to pull tk-9.0.4.2 from adang1345/cpython-source-deps
-edit PCbuild/tcltk.props TkVersion to 9.0.4.2, version number in tcltkDir to 9.0.4.1
+start with Python 3.15.3 source
+apply `tcltk.patch`
 run PCbuild/prepare_tcltk.bat in VS 2026 Developer Command Prompt
-take externals/tcltk-9.0.4.1 and push contents to https://github.com/adang1345/cpython-bin-deps under tag tcltk-9.0.4.1
+take externals/tcltk-9.0.5.1 and push contents to https://github.com/adang1345/cpython-bin-deps under tag tcltk-9.0.5.1

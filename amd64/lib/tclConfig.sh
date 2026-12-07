@@ -15,17 +15,17 @@ TCL_DLL_FILE="tcl90.dll"
 TCL_VERSION='9.0'
 TCL_MAJOR_VERSION='9'
 TCL_MINOR_VERSION='0'
-TCL_PATCH_LEVEL='9.0.4'
+TCL_PATCH_LEVEL='9.0.5'
 
 # C compiler to use for compilation.
 TCL_CC='cl'
 
 # -D flags for use with the C compiler.
-TCL_DEFS='-nologo -c   /DHAVE_CPUID=1 -W3 -wd4311 -wd4312 -wd4090 -wd4146 -wd4311 -wd4312 -FpD:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13\tcl_Dynamic\  -fp:strict -O2 -GS -GL -MD -I"D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\..\win" -I"D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\..\generic"  -I"D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\..\libtommath"  /DMP_PREC=4 /Dinline=__inline /D_CRT_SECURE_NO_DEPRECATE /D_CRT_NONSTDC_NO_DEPRECATE /DMP_FIXED_CUTOFFS /DSTDC_HEADERS /DUSE_NMAKE=1 /DHAVE_STDINT_H=1 /DHAVE_INTTYPES_H=1 /DHAVE_STDBOOL_H=1 /DTCL_WITH_EXTERNAL_TOMMATH /DMP_64BIT /DNDEBUG /DTCL_CFG_OPTIMIZED /DTCL_CFG_DO64BIT   /DBUILD_tcl'
+TCL_DEFS='-nologo -c   /DHAVE_CPUID=1 -W3 -wd4311 -wd4312 -wd4090 -wd4146 -wd4311 -wd4312 -FpC:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13\tcl_Dynamic\  -fp:strict -O2 -GS -GL -MD -I"C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\..\win" -I"C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\..\generic"  -I"C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\..\libtommath"  /DMP_PREC=4 /Dinline=__inline /D_CRT_SECURE_NO_DEPRECATE /D_CRT_NONSTDC_NO_DEPRECATE /DMP_FIXED_CUTOFFS /DSTDC_HEADERS /DUSE_NMAKE=1 /DHAVE_STDINT_H=1 /DHAVE_INTTYPES_H=1 /DHAVE_STDBOOL_H=1 /DTCL_WITH_EXTERNAL_TOMMATH /DMP_64BIT /DNDEBUG /DTCL_CFG_OPTIMIZED /DTCL_CFG_DO64BIT   /DBUILD_tcl'
 
 # Default flags used in an optimized and debuggable build, respectively.
-TCL_CFLAGS_DEBUG='-nologo -c -W3 -YX -FpD:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13\tcl_Dynamic\ -MDd'
-TCL_CFLAGS_OPTIMIZE='-nologo -c -W3 -YX -FpD:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13\tcl_Dynamic\ -MD'
+TCL_CFLAGS_DEBUG='-nologo -c -W3 -YX -FpC:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13\tcl_Dynamic\ -MDd'
+TCL_CFLAGS_OPTIMIZE='-nologo -c -W3 -YX -FpC:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13\tcl_Dynamic\ -MD'
 
 # Default linker flags used in an optimized and debuggable build, respectively.
 TCL_LDFLAGS_DEBUG='-nologo -machine:AMD64 -debug -debugtype:cv'
@@ -48,11 +48,11 @@ TCL_LIBS='kernel32.lib advapi32.lib netapi32.lib user32.lib userenv.lib ws2_32.l
 
 # Top-level directory in which Tcl's platform-independent files are
 # installed.
-TCL_PREFIX='D:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64'
+TCL_PREFIX='C:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64'
 
 # Top-level directory in which Tcl's platform-specific files (e.g.
 # executables) are installed.
-TCL_EXEC_PREFIX='D:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\bin'
+TCL_EXEC_PREFIX='C:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\bin'
 
 # Flags to pass to cc when compiling the components of a shared library:
 TCL_SHLIB_CFLAGS=''
@@ -104,15 +104,15 @@ TCL_LIB_FLAG='tcl90.lib'
 
 # String to pass to linker to pick up the Tcl library from its
 # build directory.
-TCL_BUILD_LIB_SPEC='D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13\tcl90.lib'
+TCL_BUILD_LIB_SPEC='C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13\tcl90.lib'
 
 # String to pass to linker to pick up the Tcl library from its
 # installed directory.
-TCL_LIB_SPEC='D:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\lib\tcl90.lib'
+TCL_LIB_SPEC='C:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\lib\tcl90.lib'
 
 # String to pass to the compiler so that an extension can
 # find installed Tcl headers.
-TCL_INCLUDE_SPEC='-ID:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\include'
+TCL_INCLUDE_SPEC='-IC:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\include'
 
 # Indicates whether a version numbers should be used in -l switches
 # ("ok" means it's safe to use switches like -ltcl7.5;  "nodots" means
@@ -139,12 +139,12 @@ TCL_UNSHARED_LIB_SUFFIX='90.lib'
 # different place than the directory containing the source files, this
 # points to the location of the sources, not the location where Tcl was
 # compiled.
-TCL_SRC_DIR='D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\..'
+TCL_SRC_DIR='C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\..'
 
 # List of standard directories in which to look for packages during
 # "package require" commands.  Contains the "prefix" directory plus also
 # the "exec_prefix" directory, if it is different.
-TCL_PACKAGE_PATH='D:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\lib'
+TCL_PACKAGE_PATH='C:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\lib'
 
 # Tcl supports stub.
 TCL_SUPPORTS_STUBS=1
@@ -157,17 +157,17 @@ TCL_STUB_LIB_FLAG='tclstub.lib'
 
 # String to pass to linker to pick up the Tcl stub library from its
 # build directory.
-TCL_BUILD_STUB_LIB_SPEC='-LD:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13 tclstub.lib'
+TCL_BUILD_STUB_LIB_SPEC='-LC:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13 tclstub.lib'
 
 # String to pass to linker to pick up the Tcl stub library from its
 # installed directory.
-TCL_STUB_LIB_SPEC='-LD:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\lib tclstub.lib'
+TCL_STUB_LIB_SPEC='-LC:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\lib tclstub.lib'
 
 # Path to the Tcl stub library in the build directory.
-TCL_BUILD_STUB_LIB_PATH='D:\Python-3.15.0rc1\externals\tcl-9.0.4.0\win\Release_AMD64_VC13\tclstub.lib'
+TCL_BUILD_STUB_LIB_PATH='C:\Users\adang\Desktop\GitHub\cpython\externals\tcl-9.0.5.0\win\Release_AMD64_VC13\tclstub.lib'
 
 # Path to the Tcl stub library in the install directory.
-TCL_STUB_LIB_PATH='D:\Python-3.15.0rc1\PCbuild\\..\externals\tcltk-9.0.4.0\amd64\lib\tclstub.lib'
+TCL_STUB_LIB_PATH='C:\Users\adang\Desktop\GitHub\cpython\PCbuild\\..\externals\tcltk-9.0.5.1\amd64\lib\tclstub.lib'
 
 # Name of the zlib library that extensions should use
 TCL_ZLIB_LIB_NAME='zdll.lib'
